@@ -1,82 +1,62 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Evans%20Devakrubakar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Quantitative%20Research%20%7C%20Data%20Engineering%20%7C%20M.Sc.%20Data%20Analytics&descAlignY=55&descSize=16" width="100%"/>
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Quantitative+Researcher;Full-Stack+Data+%26+IoT+Engineer;Bridging+Finance+%2B+Production+Systems" alt="Typing SVG" /></a>
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evansd0/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/geevansd2003)
-[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/evans.d4005)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:geevansd2003@google.com)
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=G%20E%20Evans%20Devakrubakar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Backend%20%7C%20Data%20%7C%20Applied%20AI&descAlignY=55&descSize=16" alt="G E Evans Devakrubakar: Backend, Data, Applied AI" width="100%"/>
 </div>
 
----
+```text
+|evans⟩ = 1/√3 ( |backend⟩ + |data⟩ + |applied AI⟩ )
+```
 
-### 👨‍💻 About Me
+<sub>My quantum state. Collapses to whichever one is on fire in production.</sub>
 
-M.Sc. candidate in **Data Analytics & Computational Sciences** at Digital University Kerala, working at the intersection of **Quantitative Finance** and **Production Data Engineering**. I build alpha-generating financial models and ship end-to-end, hardened data platforms—from database architecture to live cloud deployments.
+Physics graduate who now builds and runs software people depend on. Open to **forward deployed engineering** roles and internships.
 
-- 🔭 **Currently:** Scaling and hardening a real-time IoT cold-chain telemetry platform on AWS & PostgreSQL.
-- 📫 **Open to:** Quantitative research, FinTech, data engineering, and algorithmic trading collaborations.
+[Portfolio](https://evans-0.github.io/portfolio/?ref=github) · [LinkedIn](https://www.linkedin.com/in/evansd0/) · [Tableau](https://public.tableau.com/app/profile/evans.d4005) · [HackerRank](https://www.hackerrank.com/geevansd2003) · [Email](mailto:geevansd2003@gmail.com)
 
----
+```sql
+evans=> SELECT role, place, status FROM career;
 
-### 💼 Experience
+         role         |               place                |    status
+----------------------+------------------------------------+---------------
+ R&D Intern           | CAN Lab, Digital University Kerala | in production
+ Quant alphas         | WorldQuant BRAIN                   | Gold level
+ M.Sc. Data Analytics | Digital University Kerala          | expected 2027
+ B.Sc. Physics        | Madras Christian College           | 2021-2024
+(4 rows)
+```
 
-| Role & Organization | Key Contributions |
-| :--- | :--- |
-| **Research & Development Intern** <br> *Digital University Kerala* | <ul><li>Architected and deployed a production **IoT Cold-Chain Monitoring Platform**, migrating legacy telemetry from Google Sheets to **AWS RDS (PostgreSQL)** for real-time fleet tracking.</li><li>Engineered fault-tolerant data ingestion with local fallback queuing to prevent sensor data loss during database timeouts.</li><li>Hardened the Linux/Nginx/Gunicorn stack with automated intrusion blocking (**Fail2Ban** multi-jail policies, rate limiting, and `444` scanner drops) and custom live ops monitoring.</li></ul> |
-| **Research Consultant** <br> *WorldQuant Brain (Freelance, Remote)* | <ul><li>Design, backtest, and iterate on systematic alpha signals and factor models to capture market inefficiencies.</li><li>Optimize portfolio risk metrics—balancing Sharpe ratio, drawdown, and turnover—using quantitative finance frameworks.</li></ul> |
+## Observables
 
----
+| Quantity | Measured value |
+| :--- | ---: |
+| API endpoints on one IoT server | 93 |
+| Automated tests | 1,179 |
+| Readings lost in a live region move | 0 |
 
-### 📂 Featured Projects
+## Things I've built
 
-| Project | Description | Core Stack |
-| :--- | :--- | :--- |
-| **Real-Time IoT Cold-Chain Platform** | End-to-end telemetry dashboard monitoring live cold-chain assets, alerts, and device health. Built with resilient ingestion queuing, PostgreSQL storage, and hardened Nginx/Fail2Ban cloud deployment. | `Python` `PostgreSQL` `AWS` `Nginx` `Gunicorn` `Fail2Ban` |
-| **Indian Stock Market Portfolio Optimization** | Quantitative optimization model computing the efficient frontier for Indian equities, implementing Sharpe Ratio maximization to identify optimal risk-adjusted asset allocations. | `Python` `Pandas` `NumPy` |
-| **Financial Performance Dashboard** | Interactive executive BI dashboard tracking Gross Revenue, Profit, Discount, and Profit Margin with dynamic regional drill-downs. | `Tableau` `Data Modeling` |
+- **IoT cold-chain monitoring** (private code): the server behind a live system. Flask, PostgreSQL and AWS, with an on-disk queue that replays readings after a database outage. [Case study](https://evans-0.github.io/portfolio/cold-chain-case-study.html?ref=github)
+- **[Income-tax Act 2025 assistant](https://github.com/evans-0/tax-act-2025-rag)**: a RAG chatbot that shows its sources and does supported sums in code, because LLMs shouldn't do your taxes from memory. [Live demo](https://tax-act-2025.streamlit.app) · [Case study](https://evans-0.github.io/portfolio/tax-act-assistant-case-study.html?ref=github)
+- **[Portfolio optimization](https://github.com/evans-0/Portfolio_Optimization)**: Monte Carlo simulation to maximize the Sharpe ratio for Indian stocks.
+- **[Moodle email notifier](https://github.com/evans-0/moodle-email-notification)**: emails you about new assignments and changed due dates. No server needed.
 
----
+## Ground state
 
-### 🛠️ Technical Arsenal
+- **[nuclear_physics](https://github.com/evans-0/nuclear_physics)**: binding energy and mass excess, in Fortran. Yes, Fortran.
+- **[Matrix](https://github.com/evans-0/Matrix)**: a matrix class in pure Python, no NumPy. Then Doolittle's LU decomposition by hand, where NumPy was allowed to hold the arrays but not do the maths.
+- **[Tictactoe](https://github.com/evans-0/Tictactoe)**: C, a Makefile and a terminal.
+- **[yoda-translate](https://github.com/evans-0/yoda-translate)**: self-explanatory, it is.
+- **[dotfiles](https://github.com/evans-0/dotfiles)**: Vim, Bash and an install script for a minimal, keyboard-driven Linux setup. The `.nanorc` is from before I learned to exit Vim.
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | Python, SQL (PostgreSQL, MySQL), R, C/C++, HTML |
-| **Data Science & Quant** | Pandas, NumPy, Matplotlib, Portfolio Optimization, Alpha Research |
-| **Cloud & DevOps** | AWS (EC2, RDS), Linux, Nginx, Gunicorn, Fail2Ban, Google Cloud Platform |
-| **BI & Visualization** | Tableau, Power BI, IBM Cognos Analytics, BigQuery |
-| **Tools** | Git, GitHub, tmux, LaTeX |
+## Toolbox
 
----
-
-### 📜 Certifications & Achievements
-
-- **Certifications:** Google Cloud Career Launchpad (Data Analytics) · CFI Business Intelligence & Data Analyst (BIDA) · Duke University Behavioral Finance · IBM SQL, ETL & BI Fundamentals
-- **Achievements:** 1st Place in 3+ intercollegiate physics quizzes, including the **Madame Marie Curie Trophy (2024)** and **Battle of Brainiez (2024)**
-
----
-
-### 📊 GitHub Analytics
+```text
+languages   Python · SQL · JavaScript · R · C/C++ · Fortran (for fun)
+backend     Flask · PostgreSQL · Valkey · nginx · gunicorn · pytest
+cloud       AWS EC2/RDS · Linux · Git
+ai          RAG · LLM tool-calling · sentence-transformers
+data        Pandas · NumPy · Tableau · Power BI · BigQuery
+```
 
 <div align="center">
-
-<img height="165em" src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
-<img height="165em" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
-
-<br><br>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=evans-0&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-<br>
-
-**Contribution History**
-<br>
-<img src="https://raw.githubusercontent.com/evans-0/evans-0/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="80%"/>
-
+<img src="https://raw.githubusercontent.com/evans-0/evans-0/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contribution graph" width="80%"/>
 </div>
